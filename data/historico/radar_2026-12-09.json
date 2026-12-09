@@ -1,0 +1,549 @@
+{
+  "metadados": {
+    "titulo": "RADAR DIÁRIO DE NOTÍCIAS",
+    "data": "09/12/2026",
+    "horario_geracao": "19h15",
+    "periodo_monitorado": "07/12/2026 às 19:15 (BRT) (BRT) até 09/12/2026 às 19:15 (BRT) (BRT)"
+  },
+  "destaques_do_dia": [
+    {
+      "id": "destaque-1",
+      "titulo": "Juiz multa mineradora por descumprir liminares em ação do MPMG em Minas Gerais",
+      "bloco_origem": "BLOCO 2",
+      "fonte": "ConJur (Consultor Jurídico)",
+      "por_que_merece_atencao": "A Justiça aplicou uma multa expressiva de R$ 48,5 milhões à mineradora Sigma por descumprimento de liminares relativas a impactos socioambientais no Vale do Jequitinhonha, em Minas Gerais. O caso reforça a rigorosa atuação fiscalizatória do Ministério Público mineiro na proteção de comunidades vulneráveis.",
+      "link": "https://conjur.com.br/2026-dez-09/juiz-multa-mineradora-por-nao-sanar-danos-de-exploracao-de-litio-em-mg/",
+      "imagem_url": "https://conjur.com.br/wp-content/uploads/2026/11/imagem-mining-e1794930044580.webp"
+    },
+    {
+      "id": "destaque-2",
+      "titulo": "Fiat Argo X chega ao mercado brasileiro com produção em Betim (MG)",
+      "bloco_origem": "BLOCO 4",
+      "fonte": "Canaltech",
+      "por_que_merece_atencao": "A Fiat apresentou oficialmente o novo Argo X, hatch compacto produzido na fábrica de Betim, em Minas Gerais. O lançamento fortalece o setor automotivo mineiro ao incorporar tecnologias híbridas e avançados pacotes de segurança para o mercado nacional.",
+      "link": "https://canaltech.com.br/carros/fiat-argo-x-chega-no-precinho-para-ser-campeao-em-vendas-no-brasil/",
+      "imagem_url": "https://tl.ctcdn.com.br/SSnWcclaWYsteUGIPFCKQzWtqz4=/1200x675/smart/filters:format(webp):quality(85)/c8819b90-f4b1-4109-afbe-e0de09dbdae4.jpg"
+    },
+    {
+      "id": "destaque-3",
+      "titulo": "Inadimplência no agro bate recorde e atinge 9% da população rural brasileira",
+      "bloco_origem": "BLOCO 6",
+      "fonte": "Canal Rural",
+      "por_que_merece_atencao": "A inadimplência no agronegócio atingiu um patamar recorde de 9% da população rural brasileira, afetando cerca de 963 mil produtores. O cenário revela pressões severas sobre o fluxo de caixa do setor devido a custos elevados e restrições de crédito.",
+      "link": "https://www.canalrural.com.br/economia/inadimplencia-no-agro-bate-recorde-e-atinge-9-da-populacao-rural-brasileira/",
+      "imagem_url": "https://imagens-cdn.canalrural.com.br/2026/04/dividas-no-campo.jpg"
+    },
+    {
+      "id": "destaque-4",
+      "titulo": "Inflação em 2027: o que esperar do IPCA",
+      "bloco_origem": "BLOCO 6",
+      "fonte": "Suno Notícias",
+      "por_que_merece_atencao": "Analistas do mercado financeiro elevaram a projeção do IPCA para 5,19% em 2027, mantendo a inflação acima do teto da meta. A expectativa de juros elevados impacta diretamente as condições de crédito e as perspectivas econômicas.",
+      "link": "https://www.suno.com.br/noticias/inflacao-ipc-selic-2027-21226/",
+      "imagem_url": "https://files.sunoresearch.com.br/n/uploads/2022/06/Modelo2.jpg"
+    },
+    {
+      "id": "destaque-5",
+      "titulo": "Anthropic proíbe uso do Claude em pesquisas de vulnerabilidades de criptografia",
+      "bloco_origem": "BLOCO 3",
+      "fonte": "TechCrunch - AI",
+      "por_que_merece_atencao": "A Anthropic proibiu o uso de seu assistente Claude em pesquisas sobre vulnerabilidades de criptografia, gerando debates cruciais sobre os limites de segurança no desenvolvimento de inteligências artificiais.",
+      "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "imagem_url": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800"
+    }
+  ],
+  "blocos": [
+    {
+      "id": "seguranca-publica",
+      "numero": 1,
+      "nome": "SEGURANÇA PÚBLICA, POLÍCIA E INTELIGÊNCIA",
+      "nome_curto": "Segurança",
+      "aviso_cobertura": "Atenção técnica: 3 de 12 fontes consultadas para este bloco apresentaram indisponibilidade temporária (Fórum Brasileiro de Segurança Pública, SerpAPI Google News (\"Polícia Militar\" \"Minas Gerais\" OR PMMG), SerpAPI Google News (\"segurança pública\" \"Minas Gerais\" OR \"B)), o que pode ter reduzido parcialmente a cobertura.",
+      "noticias": [
+        {
+          "id": "b1-n1",
+          "titulo": "Polícia Militar prende suspeitos de tentativas de feminicídio e crimes graves em Belo Horizonte e região",
+          "data_publicacao": "08/12/2026, 14:55",
+          "fonte": "G1 Minas Gerais",
+          "resumo": "A Polícia Militar de Minas Gerais atuou em casos de grande repercussão na segurança pública, incluindo a prisão de um homem de 38 anos suspeito de tentar matar a ex-companheira a tiros no bairro Alto Vera Cruz, em Belo Horizonte, e capturado na zona rural de Inhaúma após romper tornozeleira eletrônica. Em outra ocorrência na capital, um homem foi preso no Aglomerado da Serra por tentativa de feminicídio após tentar atear fogo na ex-companheira e no filho de cinco anos, ação impedida pela avó da criança.",
+          "relevancia": "Alta",
+          "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/08/homem-e-preso-suspeito-de-ser-autor-de-tentativa-de-feminicidio-na-regiao-leste-de-bh.ghtml",
+          "links_complementares": [
+            {
+              "fonte": "G1 Minas Gerais",
+              "url": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/08/video-mostra-desespero-de-mae-apos-homem-tentar-atear-fogo-nela-e-no-filho-em-bh.ghtml"
+            }
+          ],
+          "imagem_url": "https://s2-g1.glbimg.com/j0Bqq13Wz_0liwxErtVTdai5igw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/A/BECFhqQWmRMs398gHK9g/pmmg-viatura-1-.jpg"
+        },
+        {
+          "id": "b1-n2",
+          "titulo": "Balanço estadual destaca atuação de unidades móveis de segurança pública e prevenção em Minas Gerais",
+          "data_publicacao": "08/12/2026, 09:00",
+          "fonte": "Agência Minas (Governo de MG)",
+          "resumo": "A Secretaria de Estado de Justiça e Segurança Pública de Minas Gerais (Sejusp-MG divulgou balanço das vans itinerantes dos programas Proteja Minas e Cread, voltadas ao acolhimento de mulheres, meninas e dependentes químicos. Em poucos meses de operação, os veículos percorreram milhares de quilômetros e realizaram centenas de atendimentos e milhares de abordagens em Belo Horizonte e no interior, aproximando os serviços de proteção social e segurança pública da população vulnerável.",
+          "relevancia": "Média",
+          "link": "https://www.agenciaminas.mg.gov.br/noticia/balanco-2023-2026-unidades-moveis-estaduais-aproximam-os-mineiros-dos-servicos-da-seguranca-publica",
+          "links_complementares": [],
+          "imagem_url": "https://www.agenciaminas.mg.gov.br/api/files/news_adbeb5672b0b2d3b6146088137f6ed0e-unidades-maveis-2.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "ministerio-publico-direito",
+      "numero": 2,
+      "nome": "MINISTÉRIO PÚBLICO, DIREITO E LEGISLAÇÃO",
+      "nome_curto": "Direito & MP",
+      "aviso_cobertura": null,
+      "noticias": [
+        {
+          "id": "b2-n1",
+          "titulo": "Juiz multa mineradora por descumprir liminares em ação do MPMG em Minas Gerais",
+          "data_publicacao": "09/12/2026, 09:45",
+          "fonte": "ConJur (Consultor Jurídico)",
+          "resumo": "A 1ª Vara Cível, Criminal e de Execuções Criminais de Araçuaí (MG), atendendo a uma ação civil pública movida pelo Ministério Público de Minas Gerais, aplicou multa acumulada de R$ 48,5 milhões à mineradora Sigma por descumprimento de liminares. A empresa falhou em conter ruídos noturnos e em construir acessos para famílias isoladas no Vale do Jequitinhonha. O magistrado também elevou a multa diária por descumprimento para R$ 750 mil, reforçando a atuação fiscalizatória e de proteção socioambiental do Ministério Público mineiro na região.",
+          "relevancia": "Alta",
+          "link": "https://conjur.com.br/2026-dez-09/juiz-multa-mineradora-por-nao-sanar-danos-de-exploracao-de-litio-em-mg/",
+          "links_complementares": [],
+          "imagem_url": "https://conjur.com.br/wp-content/uploads/2026/11/imagem-mining-e1794930044580.webp"
+        }
+      ]
+    },
+    {
+      "id": "inteligencia-artificial",
+      "numero": 3,
+      "nome": "INTELIGÊNCIA ARTIFICIAL E ECOSSISTEMA DE IA",
+      "nome_curto": "IA",
+      "aviso_cobertura": null,
+      "noticias": [
+        {
+          "id": "b3-n1",
+          "titulo": "Anthropic proíbe uso do Claude em pesquisas de vulnerabilidades de criptografia",
+          "data_publicacao": "08/12/2026, 16:45",
+          "fonte": "TechCrunch - AI",
+          "resumo": "Diante de crescentes debates sobre o uso indevido de inteligências artificiais, a Anthropic implementou novas diretrizes de segurança proibindo usuários — inclusive pesquisadores verificados — de utilizarem o assistente Claude para pesquisar falhas em padrões de criptografia amplamente utilizados. As restrições visam impedir potenciais ataques a algoritmos atuais e de pós-quântica.",
+          "relevancia": "Alta",
+          "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+          "links_complementares": [],
+          "imagem_url": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800"
+        },
+        {
+          "id": "b3-n2",
+          "titulo": "Google lança Nano Banana 3 com foco em edição avançada de objetos e imagens",
+          "data_publicacao": "08/12/2026, 15:31",
+          "fonte": "Tecnoblog",
+          "resumo": "O Google anunciou o Nano Banana 3, nova geração de seu modelo de inteligência artificial voltado à criação e edição de imagens, integrado aos apps do Gemini, Google AI Studio e Google Search. O sistema traz melhorias significativas na compreensão espacial, permitindo selecionar, mover e alterar elementos específicos de forma individual sem afetar o resto da cena e oferecendo suporte nativo a fundos transparentes.",
+          "relevancia": "Alta",
+          "link": "https://tecnoblog.net/noticias/google-lanca-nano-banana-3-que-agora-permite-editar-objetos-separadamente/",
+          "links_complementares": [
+            {
+              "fonte": "Canaltech",
+              "url": "https://canaltech.com.br/inteligencia-artificial/google-lanca-nano-banana-3-com-edicao-de-imagens-mais-precisa-e-novos-recursos/"
+            }
+          ],
+          "imagem_url": "https://www.youtube.com/embed/Np09kWcQXzU"
+        }
+      ]
+    },
+    {
+      "id": "tecnologia-software",
+      "numero": 4,
+      "nome": "TECNOLOGIA, SOFTWARE E DESENVOLVIMENTO",
+      "nome_curto": "Tecnologia",
+      "aviso_cobertura": null,
+      "noticias": [
+        {
+          "id": "b4-n1",
+          "titulo": "Fiat Argo X chega ao mercado brasileiro com produção em Betim (MG)",
+          "data_publicacao": "09/12/2026, 08:41",
+          "fonte": "Canaltech",
+          "resumo": "A Fiat apresentou oficialmente o novo Argo X, hatch compacto produzido em Betim, Minas Gerais, derivado do modelo europeu Grande Panda e construído sobre a plataforma CMP-EVO da Stellantis. Com pré-venda iniciada em dezembro e entregas previstas para o início de 2027, o modelo chega em versões aspiradas e na configuração híbrida Audace T200, trazendo seis airbags e pacote ADAS de série para disputar o mercado nacional.",
+          "relevancia": "Alta",
+          "link": "https://canaltech.com.br/carros/fiat-argo-x-chega-no-precinho-para-ser-campeao-em-vendas-no-brasil/",
+          "links_complementares": [],
+          "imagem_url": "https://tl.ctcdn.com.br/SSnWcclaWYsteUGIPFCKQzWtqz4=/1200x675/smart/filters:format(webp):quality(85)/c8819b90-f4b1-4109-afbe-e0de09dbdae4.jpg"
+        },
+        {
+          "id": "b4-n2",
+          "titulo": "Novidades no app Atalhos do ecossistema Apple com recursos de inteligência artificial",
+          "data_publicacao": "09/12/2026, 08:00",
+          "fonte": "MacMagazine (Ecossistema Apple/iPhone)",
+          "resumo": "O aplicativo Atalhos para iPhone, iPad e Mac ganhou novas ferramentas integradas à Apple Intelligence, permitindo a criação de rotinas por meio de descrições em linguagem natural. Usuários e desenvolvedores agora contam com recursos avançados para relatar problemas diretamente no app e automatizar fluxos complexos, como a gestão de players de mídia e o comportamento de atalhos personalizados nos sistemas da Apple.",
+          "relevancia": "Alta",
+          "link": "https://macmagazine.com.br/post/2026/12/09/como-comunicar-um-problema-com-atalhos-criados-por-descricao-iphone-ipad-e-mac/",
+          "links_complementares": [
+            {
+              "fonte": "MacMagazine (Ecossistema Apple/iPhone)",
+              "url": "https://macmagazine.com.br/post/2026/12/09/como-fazer-o-botao-de-play-do-mac-abrir-o-player-de-musica-de-sua-preferencia/"
+            }
+          ],
+          "imagem_url": "https://macmagazine.com.br/wp-content/uploads/2026/11/12-comunicar-problema-atalho-1260x838.png"
+        },
+        {
+          "id": "b4-n3",
+          "titulo": "Atualizações no Apple Pay e expansão do serviço em novos mercados",
+          "data_publicacao": "08/12/2026, 22:21",
+          "fonte": "9to5Mac",
+          "resumo": "A Apple reformulou o fluxo de checkout do Apple Pay no iOS para aplicativos e sites, facilitando a alternância entre cartões de crédito e a visualização de recompensas e saldos diretamente na carteira digital. Paralelamente, o serviço de pagamentos sem contato foi oficialmente lançado no Paquistão, ampliando a presença global da tecnologia em parceria com importantes instituições financeiras locais.",
+          "relevancia": "Alta",
+          "link": "https://9to5mac.com/2026/12/08/ios-27-makes-it-easier-to-switch-between-apple-pay-cards/",
+          "links_complementares": [
+            {
+              "fonte": "MacMagazine (Ecossistema Apple/iPhone)",
+              "url": "https://macmagazine.com.br/post/2026/12/08/apple-pay-esta-agora-disponivel-no-paquistao/"
+            }
+          ],
+          "imagem_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-pay-ios-27.jpeg?quality=82&strip=all&resize=1200,628"
+        },
+        {
+          "id": "b4-n4",
+          "titulo": "Xbox libera login rápido com credenciais da Apple e do Google",
+          "data_publicacao": "09/12/2026, 07:30",
+          "fonte": "Canaltech",
+          "resumo": "A divisão Xbox da Microsoft implementou o suporte para criação de contas utilizando credenciais do Google e da Apple em consoles, PCs e dispositivos móveis. A novidade reduz drasticamente o tempo necessário para novos usuários concluírem o cadastro na plataforma, agilizando o acesso aos serviços de jogos da empresa.",
+          "relevancia": "Média",
+          "link": "https://canaltech.com.br/games/xbox-libera-login-rapido-com-apple-e-google-no-pc-e-consoles/",
+          "links_complementares": [],
+          "imagem_url": "https://tl.ctcdn.com.br/QOe4M84ZOSXVPTFB9ou-iOaQvec=/1200x675/smart/filters:format(webp):quality(85)/2457327d-b253-4aad-9cdf-b83f5831f011.jpg"
+        },
+        {
+          "id": "b4-n5",
+          "titulo": "Projeto de engenharia reversa permite rodar o watchOS em iPod nano antigo",
+          "data_publicacao": "08/12/2026, 11:35",
+          "fonte": "MacMagazine (Ecossistema Apple/iPhone)",
+          "resumo": "Um projeto independente publicado no GitHub demonstrou a viabilidade de executar versões antigas do watchOS em um iPod nano de sétima geração por meio de engenharia reversa e camadas personalizadas de compatibilidade. O desenvolvedor responsável adaptou o kernel e o gerenciamento de memória para fazer o sistema rodar no hardware clássico sem a necessidade de pareamento com um iPhone.",
+          "relevancia": "Média",
+          "link": "https://macmagazine.com.br/post/2026/12/08/projeto-permite-rodar-o-watchos-no-ipod-nano-de-7a-geracao/",
+          "links_complementares": [],
+          "imagem_url": "https://macmagazine.com.br/wp-content/uploads/2026/12/08-ipod-nano-watchos-1260x710.jpg"
+        }
+      ]
+    },
+    {
+      "id": "investimentos-financas",
+      "numero": 5,
+      "nome": "INVESTIMENTOS, MERCADO FINANCEIRO E FINANÇAS",
+      "nome_curto": "Finanças",
+      "aviso_cobertura": null,
+      "noticias": [
+        {
+          "id": "b5-n1",
+          "titulo": "Ágora indica Klabin e Usiminas em recomendações de day trade",
+          "data_publicacao": "09/12/2026, 09:47",
+          "fonte": "Money Times",
+          "resumo": "A Ágora Investimentos divulgou suas recomendações de day trade para o pregão, apontando papéis como Klabin (KLBN11) para compra e Usiminas (USIM5) para venda, com potenciais de ganho estimados em até 1,5%. O relatório destaca metas de preço e níveis de stop para auxiliar investidores nas operações de curto prazo na bolsa.",
+          "relevancia": "Alta",
+          "link": "https://www.moneytimes.com.br/day-trade-compre-klabin-klbn11-e-venda-usiminas-usim5-para-ganhar-ate-15-hoje-9-segundo-a-agora-lils/",
+          "links_complementares": [],
+          "imagem_url": "https://www.moneytimes.com.br/uploads/2026/07/toro-day-trade-300x169-1.jpg"
+        },
+        {
+          "id": "b5-n2",
+          "titulo": "Novo fundo imobiliário de shoppings TVMO11 busca captação de até R$ 464 milhões",
+          "data_publicacao": "08/12/2026, 19:59",
+          "fonte": "Suno Notícias",
+          "resumo": "O Tivio Malls Opportunities II (TVMO11) é um novo fundo imobiliário voltado para o setor de shopping centers que estreou no mercado com cotas a R$ 100 e meta de captação de até R$ 464 milhões em sua primeira emissão. O regulamento do fundo estabelece um mecanismo de lock-up de cinco anos, impedindo a negociação imediata das cotas no mercado secundário.",
+          "relevancia": "Alta",
+          "link": "https://www.suno.com.br/noticias/tvmo11-fundo-shoppings-lock-up-cinco-anos/",
+          "links_complementares": [],
+          "imagem_url": "https://files.sunoresearch.com.br/n/uploads/2026/12/BH-SHOPPING_Divulgacao3.webp"
+        },
+        {
+          "id": "b5-n3",
+          "titulo": "RECR11 anuncia 14ª emissão de cotas para captar até R$ 280 milhões",
+          "data_publicacao": "08/12/2026, 19:34",
+          "fonte": "Suno Notícias",
+          "resumo": "O fundo imobiliário REC Recebíveis Imobiliários (RECR11) aprovou sua 14ª emissão de cotas com o objetivo de captar até R$ 280 milhões para a aquisição de novos ativos imobiliários. A oferta ocorre após o fundo elevar o pagamento de dividendos aos seus cotistas. O preço unitário foi fixado com base no valor patrimonial, e a operação conta com captação mínima destinada a investidores em geral.",
+          "relevancia": "Alta",
+          "link": "https://www.suno.com.br/noticias/recr11-nova-emissao-cotas-280-milhoes/",
+          "links_complementares": [],
+          "imagem_url": "https://files.sunoresearch.com.br/n/uploads/2026/12/IRDM11-2-jpg.webp"
+        },
+        {
+          "id": "b5-n4",
+          "titulo": "Empresas da B3 aumentam distribuição de dividendos no terceiro trimestre",
+          "data_publicacao": "09/12/2026, 10:00",
+          "fonte": "Money Times",
+          "resumo": "Um levantamento global apontou que o Brasil expandiu em mais de 26% a distribuição de proventos no terceiro trimestre, impulsionado pelo desempenho favorável das commodities e pelo destaque da Vale (VALE3). O setor de metais básicos liderou o crescimento de pagamentos, reforçando a atratividade do mercado brasileiro para investidores focados em renda passiva.",
+          "relevancia": "Média",
+          "link": "https://www.moneytimes.com.br/vale-vale3-puxa-a-fila-e-empresas-da-b3-aumentam-pagamento-de-dividendos-em-mais-de-26-no-3t26-veja-como-multiplicar-os-seus-ganhos-lbrdjm061/",
+          "links_complementares": [],
+          "imagem_url": "https://www.moneytimes.com.br/uploads/2026/07/vale-vale3.jpg"
+        },
+        {
+          "id": "b5-n5",
+          "titulo": "ETF LFTB11 ultrapassa marca de R$ 7 bilhões e lidera renda fixa na B3",
+          "data_publicacao": "09/12/2026, 08:35",
+          "fonte": "Suno Notícias",
+          "resumo": "O fundo de índice LFTB11, estruturado para combinar títulos públicos atrelados à Selic e à inflação, superou R$ 7 bilhões em patrimônio e alcançou cerca de 80 mil cotistas, consolidando-se como o maior ETF de renda fixa da B3. O crescimento reflete a expansão dessa classe de ativos na indústria de fundos brasileira.",
+          "relevancia": "Média",
+          "link": "https://www.suno.com.br/noticias/lftb11-maior-etf-renda-fixa-b3-gss/",
+          "links_complementares": [],
+          "imagem_url": "http://files.sunoresearch.com.br/n/uploads/2026/05/hand-putting-coin-piggy-bank-growth-chart-1-scaled.webp"
+        }
+      ]
+    },
+    {
+      "id": "economia-agro",
+      "numero": 6,
+      "nome": "ECONOMIA E MERCADO AGROPECUÁRIO",
+      "nome_curto": "Economia & Agro",
+      "aviso_cobertura": null,
+      "noticias": [
+        {
+          "id": "b6-n1",
+          "titulo": "Inflação em 2027: o que esperar do IPCA",
+          "data_publicacao": "09/12/2026, 10:00",
+          "fonte": "Suno Notícias",
+          "resumo": "Analistas do mercado financeiro elevaram para 5,19% a projeção do IPCA para 2027, mantendo o indicador de inflação acima do teto da meta oficial. As projeções macroeconômicas também destacam a taxa Selic esperada em 13,00% ao ano e crescimento do PIB em 0,90%. O cenário impacta diretamente as perspectivas de investimentos e o custo do crédito no país.",
+          "relevancia": "Alta",
+          "link": "https://www.suno.com.br/noticias/inflacao-ipc-selic-2027-21226/",
+          "links_complementares": [],
+          "imagem_url": "https://files.sunoresearch.com.br/n/uploads/2022/06/Modelo2.jpg"
+        },
+        {
+          "id": "b6-n2",
+          "titulo": "Arroba do boi gordo acumula queda de 0,16% em dezembro, aponta Cepea",
+          "data_publicacao": "09/12/2026, 09:29",
+          "fonte": "Canal Rural",
+          "resumo": "O mercado de boi gordo registrou pressão nas cotações em São Paulo, onde o indicador do Cepea/Esalq fechou cotado a R$ 397,45 por arroba, acumulando leve queda no mês de dezembro. O cenário é influenciado pela maior oferta de animais, ritmo mais lento de comercialização interna e avanço na conclusão de abates pelas indústrias frigoríficas. A movimentação afeta o planejamento e a rentabilidade dos pecuaristas no encerramento do ano.",
+          "relevancia": "Alta",
+          "link": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-acumula-queda-de-016-em-dezembro-aponta-cepea/",
+          "links_complementares": [],
+          "imagem_url": "https://imagens-cdn.canalrural.com.br/2026/01/creep-feeding_27.01.2025.jpg"
+        },
+        {
+          "id": "b6-n3",
+          "titulo": "Inadimplência no agro bate recorde e atinge 9% da população rural brasileira",
+          "data_publicacao": "09/12/2026, 09:15",
+          "fonte": "Canal Rural",
+          "resumo": "A inadimplência no agronegócio alcançou 9% da população rural no segundo trimestre de 2026, patamar recorde impulsionado por custos elevados de produção e restrições no acesso ao crédito. O levantamento da Serasa aponta que cerca de 963 mil pessoas físicas estão endividadas, com forte concentração nas instituições financeiras. O problema pressiona o fluxo de caixa dos produtores rurais.",
+          "relevancia": "Alta",
+          "link": "https://www.canalrural.com.br/economia/inadimplencia-no-agro-bate-recorde-e-atinge-9-da-populacao-rural-brasileira/",
+          "links_complementares": [],
+          "imagem_url": "https://imagens-cdn.canalrural.com.br/2026/04/dividas-no-campo.jpg"
+        },
+        {
+          "id": "b6-n4",
+          "titulo": "CNA estima impacto sobre 537 mil produtores em proposta de imposto sobre alta renda",
+          "data_publicacao": "09/12/2026, 08:52",
+          "fonte": "Canal Rural",
+          "resumo": "A Confederação da Agricultura e Pecuária do Brasil estimou que a inclusão de produtores rurais pessoas físicas na proposta de tributação de alta renda afetará 537 mil produtores. A entidade alertou que a medida, atrelada ao ajuste fiscal, atinge metade dos contribuintes do setor que declaram imposto de renda e pode reduzir a atratividade de títulos de financiamento agrícola.",
+          "relevancia": "Alta",
+          "link": "https://www.canalrural.com.br/economia/cna-estima-impacto-sobre-537-mil-produtores-em-proposta-de-imposto-sobre-alta-renda/",
+          "links_complementares": [],
+          "imagem_url": "https://imagens-cdn.canalrural.com.br/2026/10/abrasca-alerta-para-alta-de-tributos-sobre-empresas-e-titulos-de-financiamento.png"
+        },
+        {
+          "id": "b6-n5",
+          "titulo": "INSS divulga calendário de pagamentos para 2027",
+          "data_publicacao": "08/12/2026, 22:30",
+          "fonte": "Agência Brasil - Economia",
+          "resumo": "O Instituto Nacional do Seguro Social divulgou o cronograma oficial de repasses para cerca de 35 milhões de beneficiários em 2027, abrangendo aposentadorias, auxílios e pensões. Os depósitos seguem a regra baseada no número final do cartão, separando quem recebe um piso salarial daqueles com ganhos superiores. A medida orienta o planejamento financeiro de milhões de aposentados e pensionistas em todo o país.",
+          "relevancia": "Alta",
+          "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/inss-divulga-calendario-de-pagamentos-para-2027",
+          "links_complementares": [],
+          "imagem_url": "https://imagens.ebc.com.br/VDkDOsSO5mpjQwq44QIieq07V_E=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/notas_50_20_10_05_02-1.jpg?itok=vPLZL4Fr"
+        },
+        {
+          "id": "b6-n6",
+          "titulo": "Cosan vende 10% da Rumo à COFCO por R$ 3,42 bilhões",
+          "data_publicacao": "09/12/2026, 10:13",
+          "fonte": "Canal Rural",
+          "resumo": "A Cosan assinou contrato para vender 10% da operadora ferroviária Rumo à COFCO International Brasil em uma transação avaliada em cerca de R$ 3,42 bilhões, dividida em duas etapas. Os recursos obtidos serão integralmente direcionados para a redução da dívida líquida da holding. A operação consolida uma parceria estratégica de longo prazo no escoamento do agronegócio.",
+          "relevancia": "Média",
+          "link": "https://www.canalrural.com.br/economia/cosan-vende-10-da-rumo-a-cofco-por-r-342-bilhoes/",
+          "links_complementares": [
+            {
+              "fonte": "Money Times",
+              "url": "https://www.moneytimes.com.br/cosan-csan3-coloca-r-34-bilhoes-no-bolso-com-venda-de-fatia-da-rumo-rail3-para-gigante-chinesa-veja-o-que-muda-bdap/"
+            }
+          ],
+          "imagem_url": "https://imagens-cdn.canalrural.com.br/2026/12/cosan-vende-10-da-rumo-a-cofco-por-r-3-42-bilhoes.png"
+        },
+        {
+          "id": "b6-n7",
+          "titulo": "Dólar cai com alívio externo e expectativa sobre pacote fiscal",
+          "data_publicacao": "09/12/2026, 09:57",
+          "fonte": "Canal Rural",
+          "resumo": "O dólar operou em leve queda, acompanhando o movimento internacional desfavorável à moeda americana e o otimismo com a possível tramitação célere de medidas fiscais no Congresso. A expectativa em torno do arcabouço fiscal influencia os ativos locais e o comportamento dos juros futuros. O desempenho cambial é monitorado de perto por investidores e exportadores.",
+          "relevancia": "Média",
+          "link": "https://www.canalrural.com.br/economia/dolar-cai-com-alivio-externo-e-expectativa-sobre-pacote-fiscal/",
+          "links_complementares": [],
+          "imagem_url": "https://imagens-cdn.canalrural.com.br/2026/11/indicacao-de-alckmin-para-a-fazenda-recebe-elogios-de-economistas-em-sp.png"
+        }
+      ]
+    },
+    {
+      "id": "concursos-educacao",
+      "numero": 7,
+      "nome": "CONCURSOS, EDUCAÇÃO E DESENVOLVIMENTO ACADÊMICO",
+      "nome_curto": "Concursos & Edu",
+      "aviso_cobertura": null,
+      "noticias": []
+    },
+    {
+      "id": "turismo-viagens",
+      "numero": 8,
+      "nome": "TURISMO, VIAGENS E AVIAÇÃO",
+      "nome_curto": "Turismo & Viagens",
+      "aviso_cobertura": "Atenção técnica: 4 de 25 fontes consultadas para este bloco apresentaram indisponibilidade temporária (Pontos pra Voar (Confins - CNF), SerpAPI Google News (\"Qatar Airways\" voo OR rota OR promoção ), SerpAPI Google News ((\"Belo Horizonte\" OR \"Minas Gerais\") (vi), SerpAPI Google News ((\"Confins\" OR \"CNF\" OR \"Belo Horizonte\"))), o que pode ter reduzido parcialmente a cobertura.",
+      "noticias": [
+        {
+          "id": "b8-n1",
+          "titulo": "Pé na areia na Bahia: Voos e diárias no Patachocas Resort a partir de R$ 1.620 por pessoa",
+          "data_publicacao": "09/12/2026, 10:08",
+          "fonte": "Melhores Destinos",
+          "resumo": "A plataforma Zarpo está oferecendo pacotes de viagem promocionais para o Patachocas Resort, localizado na Quarta Praia de Morro de São Paulo, na Bahia. Os pacotes incluem passagens aéreas de ida e volta e hospedagem com café da manhã a partir de R$ 3.240 o casal, ou R$ 1.620 por pessoa em acomodação dupla. A oferta é uma excelente oportunidade para quem busca praias paradisíacas e tranquilidade, sendo possível aplicar o cupom adicional SUMMERTIME até o fim de dezembro.",
+          "relevancia": "Alta",
+          "link": "https://www.melhoresdestinos.com.br/promocao/patachocas-pacotes-voos-diarias-1240",
+          "links_complementares": [],
+          "imagem_url": "https://www.melhoresdestinos.com.br/wp-content/uploads/2021/03/morro-de-sao-paulo-ba-patachocas-capa.jpg"
+        },
+        {
+          "id": "b8-n2",
+          "titulo": "Smiles oferece até 10 mil milhas bônus no Clube 1.000 e bônus de 80% em transferências de bancos",
+          "data_publicacao": "08/12/2026, 13:15",
+          "fonte": "Passageiro de Primeira",
+          "resumo": "O programa Smiles lançou campanhas promocionais atrativas que incluem até 10 mil milhas bônus para novas adesões ao Clube 1.000 até o final de dezembro, gerando saldo suficiente para emitir passagens para destinos como Belo Horizonte, Florianópolis e Balneário Camboriú. Adicionalmente, o programa oferece até 80% de bônus nas transferências de pontos de cartões bancários parceiros para assinantes do clube e clientes Diamante até o dia 10 de dezembro.",
+          "relevancia": "Alta",
+          "link": "https://passageirodeprimeira.com/assine-o-clube-smiles-e-ganhe-milhas-suficientes-para-voar-a-floripa-bc-ou-bh/",
+          "links_complementares": [
+            {
+              "fonte": "Passageiro de Primeira",
+              "url": "https://passageirodeprimeira.com/smiles-oferece-ate-80-de-bonus-nas-transferencias-de-pontos-dos-bancos-775-de-desconto-na-compra-de-milhas/"
+            }
+          ],
+          "imagem_url": "https://passageirodeprimeira.com/wp-content/uploads/2026/10/ganhe-milhas-suficientes-para-emitir-um-voo-para-balneario-camboriu-assinando-o-clube-smiles-2-000-capas-bia-74-1024x536.png"
+        },
+        {
+          "id": "b8-n3",
+          "titulo": "Azul Fidelidade oferece até 14 pontos por real gasto em compras no Magalu e Renner",
+          "data_publicacao": "09/12/2026, 10:00",
+          "fonte": "Pontos pra Voar",
+          "resumo": "O programa Azul Fidelidade estruturou campanhas de acúmulo turbinado em parceria com o Magalu e a Renner, válidas até 13 de dezembro de 2026. Clientes que utilizarem o cartão co-branded Azul Itaú em conjunto com a assinatura do Clube Azul podem acumular até 14 pontos por real gasto em compras online elegíveis, otimizando o saldo para futuras viagens e emissões de passagens aéreas.",
+          "relevancia": "Média",
+          "link": "https://pontospravoar.com/azul-fidelidade-e-magalu-oferecem-ate-14-pontos-por-real-gasto-em-compras-online/",
+          "links_complementares": [
+            {
+              "fonte": "Passageiro de Primeira",
+              "url": "https://passageirodeprimeira.com/azul-fidelidade-oferece-ate-14-pontos-por-real-gasto-magalu-renner/"
+            }
+          ],
+          "imagem_url": "https://pontospravoar.com/wp-content/uploads/2025/11/azul-x-magalu-reduzido-534x462.png"
+        },
+        {
+          "id": "b8-n4",
+          "titulo": "Últimos dias de cupom exclusivo com 10% de desconto para ingressos do Beto Carrero World",
+          "data_publicacao": "09/12/2026, 05:13",
+          "fonte": "Melhores Destinos",
+          "resumo": "O parque temático Beto Carrero World está com uma oferta especial em parceria com o Melhores Destinos, oferecendo ingressos a partir de R$ 89,91 com possibilidade de parcelamento em até 10 vezes sem juros. Utilizando o cupom exclusivo MDESTINOS10 no site oficial até o dia 13 de dezembro de 2026, os visitantes garantem 10% de desconto na compra, sendo uma ótima opção de lazer e entretenimento em Santa Catarina.",
+          "relevancia": "Média",
+          "link": "https://www.melhoresdestinos.com.br/promocao/ultimos-dias-cupom-exclusivo-beto-carrero-09dez26",
+          "links_complementares": [],
+          "imagem_url": "https://www.melhoresdestinos.com.br/wp-content/uploads/2025/03/beto-carrero-dicas-capa.jpg"
+        },
+        {
+          "id": "b8-n5",
+          "titulo": "Azul Fidelidade e Universal Orlando Resort oferecem até 10 pontos por real gasto",
+          "data_publicacao": "08/12/2026, 15:00",
+          "fonte": "Pontos pra Voar",
+          "resumo": "Clientes do Azul Fidelidade que planejam viagens para Orlando podem aproveitar uma nova parceria com o Universal Orlando Resort válida até 18 de dezembro de 2026. A campanha permite acumular até 10 pontos por real gasto em reservas de hotéis participantes e até 8 pontos por real na compra de ingressos para os parques, variando conforme a categoria do cliente e o cartão de crédito utilizado.",
+          "relevancia": "Média",
+          "link": "https://pontospravoar.com/azul-fidelidade-e-universal-orlando-resort-oferecem-ate-10-pontos-por-real-gasto/",
+          "links_complementares": [],
+          "imagem_url": "https://pontospravoar.com/wp-content/uploads/2026/12/Orlando-x-azul-534x462.png"
+        },
+        {
+          "id": "b8-n6",
+          "titulo": "KLM cancela 92 voos intercontinentais em dezembro devido à crise na manutenção de aeronaves",
+          "data_publicacao": "09/12/2026, 10:00",
+          "fonte": "Mercado & Eventos (Turismo e Aviação)",
+          "resumo": "A companhia aérea neerlandesa KLM confirmou o cancelamento preventivo de 92 voos intercontinentais programados para a segunda quinzena de dezembro de 2026 a partir de Amsterdã. A medida drástica decorre de gargalos globais na cadeia de suprimento de peças aeronáuticas e de atrasos internos em revisões de frotas de fuselagem larga, impactando diretamente a alta temporada de festas.",
+          "relevancia": "Baixa",
+          "link": "https://www.mercadoeeventos.com.br/aviacao-2/klm-cancela-92-voos-intercontinentais-em-dezembro-e-enfrenta-crise-na-manutencao-de-aeronaves/",
+          "links_complementares": [],
+          "imagem_url": "https://www.mercadoeeventos.com.br/wp-content/uploads/2026/12/klm.jpg"
+        }
+      ]
+    },
+    {
+      "id": "minas-gerais-regional",
+      "numero": 9,
+      "nome": "MINAS GERAIS, NEGÓCIOS E ASSUNTOS REGIONAIS",
+      "nome_curto": "Minas Gerais",
+      "aviso_cobertura": null,
+      "noticias": []
+    }
+  ],
+  "oportunidades_e_alertas": [
+    {
+      "id": "op-1",
+      "categoria": "Mercado Financeiro",
+      "titulo": "Recomendações de Day Trade da Ágora Investimentos",
+      "resumo": "A Ágora Investimentos indicou ações da Klabin (KLBN11) para compra e Usiminas (USIM5) para venda em operações de day trade, com potencial de ganho estimado em até 1,5%.",
+      "fonte": "Money Times",
+      "link": "https://www.moneytimes.com.br/day-trade-compre-klabin-klbn11-e-venda-usiminas-usim5-para-ganhar-ate-15-hoje-9-segundo-a-agora-lils/",
+      "imagem_url": "https://www.moneytimes.com.br/uploads/2026/07/toro-day-trade-300x169-1.jpg"
+    },
+    {
+      "id": "op-2",
+      "categoria": "Viagem / Rota Aérea",
+      "titulo": "Pacotes promocionais para o Patachocas Resort na Bahia",
+      "resumo": "A plataforma Zarpo oferece pacotes com passagens e hospedagem a partir de R$ 1.620 por pessoa em acomodação dupla. É possível aplicar o cupom SUMMERTIME até o fim de dezembro.",
+      "fonte": "Melhores Destinos",
+      "link": "https://www.melhoresdestinos.com.br/promocao/patachocas-pacotes-voos-diarias-1240",
+      "imagem_url": "https://www.melhoresdestinos.com.br/wp-content/uploads/2021/03/morro-de-sao-paulo-ba-patachocas-capa.jpg"
+    },
+    {
+      "id": "op-3",
+      "categoria": "Viagem / Rota Aérea",
+      "titulo": "Promoção de milhas bônus no programa Smiles",
+      "resumo": "O programa Smiles oferece até 10 mil milhas bônus para novas adesões ao Clube 1.000 e até 80% de bônus em transferências de pontos bancários para assinantes elegíveis.",
+      "fonte": "Passageiro de Primeira",
+      "link": "https://passageirodeprimeira.com/assine-o-clube-smiles-e-ganhe-milhas-suficientes-para-voar-a-floripa-bc-ou-bh/",
+      "imagem_url": "https://passageirodeprimeira.com/wp-content/uploads/2026/10/ganhe-milhas-suficientes-para-emitir-um-voo-para-balneario-camboriu-assinando-o-clube-smiles-2-000-capas-bia-74-1024x536.png"
+    },
+    {
+      "id": "op-4",
+      "categoria": "Viagem / Rota Aérea",
+      "titulo": "Desconto exclusivo em ingressos para o Beto Carrero World",
+      "resumo": "Parceria com o Melhores Destinos oferece 10% de desconto em ingressos utilizando o cupom MDESTINOS10 no site oficial até 13 de dezembro de 2026.",
+      "fonte": "Melhores Destinos",
+      "link": "https://www.melhoresdestinos.com.br/promocao/ultimos-dias-cupom-exclusivo-beto-carrero-09dez26",
+      "imagem_url": "https://www.melhoresdestinos.com.br/wp-content/uploads/2025/03/beto-carrero-dicas-capa.jpg"
+    }
+  ],
+  "nota_legal_financeira": "Informações e recomendações relativas ao mercado financeiro apenas reportam análises publicadas pelas fontes originais e não constituem aconselhamento financeiro.",
+  "confiabilidade": {
+    "fontes_consultadas": 103,
+    "fontes_indisponiveis": 21,
+    "candidatos_avaliados": 323,
+    "confirmadas_48h": 160,
+    "filtradas_repeticao": 15,
+    "consolidadas": 28,
+    "fontes_com_falha": [
+      "Fórum Brasileiro de Segurança Pública",
+      "Pontos pra Voar (Confins - CNF)",
+      "SerpAPI Google News (\"Belo Horizonte\" negócios OR transporte )",
+      "SerpAPI Google News (\"Dores do Indaiá\")",
+      "SerpAPI Google News (\"Google Gemini\" OR \"Gemini Spark\" OR Not)",
+      "SerpAPI Google News (\"Ministério Público de Minas Gerais\" OR )",
+      "SerpAPI Google News (\"Ministério Público\" \"promotor de justiç)",
+      "SerpAPI Google News (\"Polícia Militar\" \"Minas Gerais\" OR PMMG)",
+      "SerpAPI Google News (\"Qatar Airways\" voo OR rota OR promoção )",
+      "SerpAPI Google News (\"boi gordo\" arroba OR mercado OR preço)",
+      "SerpAPI Google News (\"carteira recomendada\" OR \"ações recomen)",
+      "SerpAPI Google News (\"concurso público\" (\"Ministério Público\")",
+      "SerpAPI Google News (\"fundos imobiliários\" recomendados OR FI)",
+      "SerpAPI Google News (\"iPhone\" aplicativo OR app OR iOS Apple )",
+      "SerpAPI Google News (\"mestrado\" EAD OR \"ensino a distância\" i)",
+      "SerpAPI Google News (\"segurança pública\" \"Minas Gerais\" OR \"B)",
+      "SerpAPI Google News ((\"Belo Horizonte\" OR \"Minas Gerais\") (vi)",
+      "SerpAPI Google News ((\"Confins\" OR \"CNF\" OR \"Belo Horizonte\"))",
+      "SerpAPI Google News (Anthropic OR \"Claude AI\" OR \"Claude IA\")",
+      "SerpAPI Google News (INSS aposentadoria OR aposentados OR apo)",
+      "SerpAPI Google News (programação OR programadores OR desenvol)"
+    ]
+  }
+}
