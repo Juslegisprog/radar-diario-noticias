@@ -1,0 +1,729 @@
+# Configuração oficial do Radar Diário de Notícias
+# Baseada nos 50 alertas do PDF "Alertas do Google" organizados nos 9 blocos temáticos.
+timezone: "America/Sao_Paulo"
+collection_hour: 18
+collection_minute: 0
+report_hour: 19
+report_minute: 15
+window_hours: 48
+
+# Modelos Gemini (SDK atual google-genai >= 3.2.0 / Interactions API)
+llm:
+  primary_model: "gemini-3.5-flash-lite"
+  fallback_model: "gemini-4-argon"
+  tertiary_model: "gemini-4-hydrogen"
+  max_articles_per_block_for_llm: 25
+  max_output_articles_per_block: 10
+  inter_call_delay_seconds: 1.5
+
+http:
+  user_agent: "RadarDiarioNoticiasBot/1.0 (+https://local.radar-noticias; contato-automatizado)"
+  timeout_seconds: 15
+  max_retries: 3
+  per_domain_delay_seconds: 1.0
+  max_concurrent_requests: 8
+
+# Fontes institucionais e jornalísticas diretas (RSS/Atom + páginas oficiais permitidas)
+# Cada feed é mapeado para um ou mais blocos, garantindo cobertura multifonte além do Google Notícias.
+direct_rss_feeds:
+  # Bloco 1 & 9 - MG, Segurança Pública, Gov MG
+  - name: "Agência Minas (Governo de MG)"
+    url: "https://www.agenciaminas.mg.gov.br/rss"
+    blocks: [1, 2, 7, 9]
+    source_type: "oficial"
+    priority: 1
+  - name: "G1 Minas Gerais"
+    url: "https://g1.globo.com/rss/g1/mg/minas-gerais/"
+    blocks: [1, 2, 9]
+    source_type: "regional"
+    priority: 2
+  - name: "Agência Brasil - Geral e Segurança"
+    url: "https://agenciabrasil.ebc.com.br/rss/geral/feed.xml"
+    blocks: [1, 2, 6, 7]
+    source_type: "agencia"
+    priority: 1
+  - name: "Agência Brasil - Justiça"
+    url: "https://agenciabrasil.ebc.com.br/rss/justica/feed.xml"
+    blocks: [1, 2]
+    source_type: "agencia"
+    priority: 1
+
+  # Bloco 2 - Direito, Legislação, MP, Congresso
+  - name: "Agência Senado"
+    url: "https://www12.senado.leg.br/noticias/feed/todasnoticias/RSS"
+    blocks: [2, 6]
+    source_type: "oficial"
+    priority: 1
+  - name: "Agência Câmara de Notícias"
+    url: "https://www.camara.leg.br/noticias/rss/dinamico/ultimas"
+    blocks: [2, 6]
+    source_type: "oficial"
+    priority: 1
+  - name: "ConJur (Consultor Jurídico)"
+    url: "https://www.conjur.com.br/rss.xml"
+    blocks: [2]
+    source_type: "especializado"
+    priority: 1
+
+  # Bloco 3 - Inteligência Artificial & Ecossistema IA
+  - name: "Google Blog - AI"
+    url: "https://blog.google/technology/ai/rss/"
+    blocks: [3]
+    source_type: "oficial_empresa"
+    priority: 1
+  - name: "Google Blog - Health"
+    url: "https://blog.google/technology/health/rss/"
+    blocks: [3]
+    source_type: "oficial_empresa"
+    priority: 1
+  - name: "TechCrunch - AI"
+    url: "https://techcrunch.com/category/artificial-intelligence/feed/"
+    blocks: [3, 4]
+    source_type: "especializado"
+    priority: 1
+  - name: "The Verge - AI"
+    url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+    blocks: [3, 4]
+    source_type: "especializado"
+    priority: 2
+  - name: "Ars Technica - AI"
+    url: "https://feeds.arstechnica.com/arstechnica/technology-lab"
+    blocks: [3, 4]
+    source_type: "especializado"
+    priority: 2
+
+  # Bloco 4 - Tecnologia, Software, Desenvolvimento, Apple/iPhone
+  - name: "Tecnoblog"
+    url: "https://tecnoblog.net/feed/"
+    blocks: [3, 4]
+    source_type: "especializado"
+    priority: 2
+  - name: "Canaltech"
+    url: "https://canaltech.com.br/rss/"
+    blocks: [3, 4]
+    source_type: "especializado"
+    priority: 2
+  - name: "MacMagazine (Ecossistema Apple/iPhone)"
+    url: "https://macmagazine.com.br/feed/"
+    blocks: [4]
+    source_type: "especializado"
+    priority: 1
+  - name: "9to5Mac"
+    url: "https://9to5mac.com/feed/"
+    blocks: [4]
+    source_type: "especializado"
+    priority: 2
+  - name: "InfoQ Brasil (Programação e Software)"
+    url: "https://feed.infoq.com/br"
+    blocks: [3, 4]
+    source_type: "especializado"
+    priority: 1
+
+  # Bloco 5 - Investimentos, Mercado Financeiro e Finanças
+  - name: "InfoMoney - Mercados"
+    url: "https://www.infomoney.com.br/mercados/feed/"
+    blocks: [5, 6]
+    source_type: "especializado"
+    priority: 1
+  - name: "InfoMoney - Onde Investir"
+    url: "https://www.infomoney.com.br/onde-investir/feed/"
+    blocks: [5]
+    source_type: "especializado"
+    priority: 1
+  - name: "Money Times"
+    url: "https://www.moneytimes.com.br/feed/"
+    blocks: [5, 6]
+    source_type: "especializado"
+    priority: 1
+  - name: "Suno Notícias"
+    url: "https://www.suno.com.br/noticias/feed/"
+    blocks: [5, 6]
+    source_type: "especializado"
+    priority: 1
+
+  # Bloco 6 - Economia, INSS e Agropecuária
+  - name: "Agência Brasil - Economia"
+    url: "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml"
+    blocks: [5, 6]
+    source_type: "agencia"
+    priority: 1
+  - name: "Canal Rural"
+    url: "https://www.canalrural.com.br/feed/"
+    blocks: [6]
+    source_type: "especializado"
+    priority: 1
+
+  # Bloco 7 - Concursos, Educação e Pós/Mestrado
+  - name: "G1 Concursos"
+    url: "https://g1.globo.com/rss/g1/concursos-e-emprego/"
+    blocks: [7, 2]
+    source_type: "nacional"
+    priority: 1
+  - name: "Agência Brasil - Educação"
+    url: "https://agenciabrasil.ebc.com.br/rss/educacao/feed.xml"
+    blocks: [7]
+    source_type: "agencia"
+    priority: 2
+
+  # Bloco 8 - Turismo, Viagens e Aviação (incluindo promoções saindo de CNF/BH e viagens de carro de BH/MG)
+  - name: "Melhores Destinos (Saindo de Belo Horizonte)"
+    display_name: "Melhores Destinos"
+    url: "https://www.melhoresdestinos.com.br/?s=Belo+Horizonte&feed=rss2"
+    blocks: [8]
+    source_type: "especializado"
+    priority: 1
+  - name: "Melhores Destinos (Aeroporto de Confins - CNF)"
+    display_name: "Melhores Destinos"
+    url: "https://www.melhoresdestinos.com.br/?s=Confins&feed=rss2"
+    blocks: [8]
+    source_type: "especializado"
+    priority: 1
+  - name: "Melhores Destinos (Minas Gerais e Viagens de Carro)"
+    display_name: "Melhores Destinos"
+    url: "https://www.melhoresdestinos.com.br/?s=Minas+Gerais&feed=rss2"
+    blocks: [8]
+    source_type: "especializado"
+    priority: 1
+  - name: "Melhores Destinos (Aluguel de Carro e Roteiros)"
+    display_name: "Melhores Destinos"
+    url: "https://www.melhoresdestinos.com.br/?s=aluguel+de+carro&feed=rss2"
+    blocks: [8]
+    source_type: "especializado"
+    priority: 1
+  - name: "Melhores Destinos"
+    url: "https://www.melhoresdestinos.com.br/feed"
+    blocks: [8]
+    source_type: "especializado"
+    priority: 2
+  - name: "Passageiro de Primeira (Belo Horizonte)"
+    display_name: "Passageiro de Primeira"
+    url: "https://passageirodeprimeira.com/?s=Belo+Horizonte&feed=rss2"
+    blocks: [8]
+    source_type: "especializado"
+    priority: 1
+  - name: "Passageiro de Primeira (Confins - CNF)"
+    display_name: "Passageiro de Primeira"
+    url: "https://passageirodeprimeira.com/?s=Confins&feed=rss2"
+    blocks: [8]
+    source_type: "especializado"
+    priority: 1
+  - name: "Passageiro de Primeira"
+    url: "https://passageirodeprimeira.com/feed/"
+    blocks: [8]
+    source_type: "especializado"
+    priority: 2
+  - name: "Pontos pra Voar (Confins - CNF)"
+    display_name: "Pontos pra Voar"
+    url: "https://pontospravoar.com/search/Confins/feed/rss2/"
+    blocks: [8]
+    source_type: "especializado"
+    priority: 1
+  - name: "Pontos pra Voar"
+    url: "https://pontospravoar.com/feed/"
+    blocks: [8]
+    source_type: "especializado"
+    priority: 2
+  - name: "Viagem e Turismo"
+    url: "https://viagemeturismo.abril.com.br/feed/"
+    blocks: [8]
+    source_type: "especializado"
+    priority: 2
+  - name: "Mercado & Eventos (Turismo e Aviação)"
+    url: "https://www.mercadoeeventos.com.br/feed/"
+    blocks: [8]
+    source_type: "especializado"
+    priority: 2
+  - name: "G1 Turismo e Viagem"
+    url: "https://g1.globo.com/rss/g1/turismo-e-viagem/"
+    blocks: [8]
+    source_type: "especializado"
+    priority: 2
+  - name: "Simple Flying (Aviação Internacional)"
+    url: "https://simpleflying.com/feed/"
+    blocks: [8]
+    source_type: "especializado"
+    priority: 3
+
+# Páginas institucionais diretas para scraping leve (sempre respeitando robots.txt)
+official_web_sources:
+  - name: "MPMG - Notícias Institucionais"
+    url: "https://www.mpmg.mp.br/portal/menu/comunicacao/noticias/"
+    blocks: [2, 7]
+    source_type: "oficial"
+    link_selector: "a[href*='/noticias/']"
+  - name: "PMMG - Agência de Notícias"
+    url: "https://www.policiamilitar.mg.gov.br/site/noticias"
+    blocks: [1]
+    source_type: "oficial"
+    link_selector: "a[href*='noticia']"
+  - name: "Anthropic Newsroom"
+    url: "https://www.anthropic.com/news"
+    blocks: [3]
+    source_type: "oficial_empresa"
+    link_selector: "a[href*='/news/']"
+  - name: "Fórum Brasileiro de Segurança Pública"
+    url: "https://forumseguranca.org.br/noticias/"
+    blocks: [1]
+    source_type: "institucional"
+    link_selector: "a[href*='forumseguranca.org.br/']"
+
+# Os 9 Blocos Temáticos oficiais preservando integralmente os 50 alertas do PDF
+blocks:
+  - id: 1
+    code: "BLOCO 1"
+    title: "SEGURANÇA PÚBLICA, POLÍCIA E INTELIGÊNCIA"
+    priority_focus: "Decisões e mudanças institucionais na PMMG, segurança pública em MG, inteligência policial, Fórum Brasileiro de Segurança Pública, Belo Horizonte e Dores do Indaiá."
+    pdf_alerts:
+      - '"Polícia Militar" + "Minas Gerais"'
+      - 'fórum brasileiro de segurança pública'
+      - '"Belo Horizonte"'
+      - '"Dores do Indaiá"'
+    keywords:
+      - "polícia militar de minas gerais"
+      - "pmmg"
+      - "segurança pública"
+      - "minas gerais"
+      - "fórum brasileiro de segurança pública"
+      - "inteligência policial"
+      - "criminalidade"
+      - "policiamento"
+      - "belo horizonte"
+      - "dores do indaiá"
+      - "polícia civil mg"
+      - "sejusp"
+    google_news_queries:
+      - query: '"Polícia Militar" "Minas Gerais" OR PMMG'
+        hl: "pt-BR"
+        gl: "BR"
+      - query: '"segurança pública" "Minas Gerais" OR "Belo Horizonte"'
+        hl: "pt-BR"
+        gl: "BR"
+      - query: '"Fórum Brasileiro de Segurança Pública" OR "inteligência policial"'
+        hl: "pt-BR"
+        gl: "BR"
+      - query: '"Dores do Indaiá" polícia OR segurança'
+        hl: "pt-BR"
+        gl: "BR"
+
+  - id: 2
+    code: "BLOCO 2"
+    title: "MINISTÉRIO PÚBLICO, DIREITO E LEGISLAÇÃO"
+    priority_focus: "Decisões e operações institucionais do MPMG, Ministério Público brasileiro, novas leis sancionadas e alterações legislativas, concursos para promotor de justiça e congressos jurídicos em MG."
+    pdf_alerts:
+      - '"Ministério Público de Minas Gerais"'
+      - '"Concurso Público" + MPMG'
+      - '"Concurso Público" + "Ministério Público"'
+      - 'concurso + promotor de justiça'
+      - '"Nova lei" no brasil'
+      - 'congresso de direito + minas gerais'
+      - 'congresso jurídico + minas gerais'
+    keywords:
+      - "ministério público de minas gerais"
+      - "mpmg"
+      - "ministério público"
+      - "promotor de justiça"
+      - "procurador"
+      - "nova lei"
+      - "alteração legislativa"
+      - "lei sancionada"
+      - "projeto de lei"
+      - "congresso jurídico"
+      - "congresso de direito"
+      - "stf"
+      - "stj"
+      - "cnmp"
+    google_news_queries:
+      - query: '"Ministério Público de Minas Gerais" OR MPMG'
+        hl: "pt-BR"
+        gl: "BR"
+      - query: '"Ministério Público" "promotor de justiça" concurso OR atuação'
+        hl: "pt-BR"
+        gl: "BR"
+      - query: '"nova lei" Brasil sancionada OR aprovada'
+        hl: "pt-BR"
+        gl: "BR"
+      - query: '("congresso jurídico" OR "congresso de direito") "Minas Gerais"'
+        hl: "pt-BR"
+        gl: "BR"
+
+  - id: 3
+    code: "BLOCO 3"
+    title: "INTELIGÊNCIA ARTIFICIAL E ECOSSISTEMA DE IA"
+    priority_focus: "Novos modelos e ferramentas de IA, atualizações de Anthropic/Claude, Google Gemini/Google IA/Gemini Spark/Google Health/NotebookLM/Pinpoint, Perplexity, prompts de IA e eventos de IA em MG."
+    pdf_alerts:
+      - '"Inteligência Artificial"'
+      - 'IA'
+      - 'Anthropic'
+      - 'claude'
+      - 'Claude IA'
+      - 'Google Gemini'
+      - 'Google IA'
+      - 'gemini spark'
+      - 'Google Health'
+      - 'Notebook LM'
+      - 'perplexity'
+      - 'Pinpoint Google'
+      - 'Prompt IA'
+      - 'Prompt para Gemini'
+      - 'Prompts Claude'
+      - 'Prompts gemini'
+      - 'evento + inteligência artificial + minas gerais'
+    keywords:
+      - "inteligência artificial"
+      - "anthropic"
+      - "claude"
+      - "gemini"
+      - "gemini spark"
+      - "google ai"
+      - "google ia"
+      - "google health"
+      - "notebooklm"
+      - "notebook lm"
+      - "perplexity"
+      - "pinpoint"
+      - "prompt"
+      - "llm"
+      - "modelo de ia"
+      - "agente de ia"
+    google_news_queries:
+      - query: 'Anthropic OR "Claude AI" OR "Claude IA"'
+        hl: "pt-BR"
+        gl: "BR"
+      - query: '"Google Gemini" OR "Gemini Spark" OR NotebookLM OR "Google Health"'
+        hl: "pt-BR"
+        gl: "BR"
+      - query: 'Perplexity AI OR "Pinpoint" Google IA'
+        hl: "pt-BR"
+        gl: "BR"
+      - query: '"Inteligência Artificial" lançamento OR modelo OR ferramenta OR prompt'
+        hl: "pt-BR"
+        gl: "BR"
+      - query: 'Anthropic Claude OR "Google Gemini" OR Perplexity launch OR update'
+        hl: "en-US"
+        gl: "US"
+      - query: 'evento "inteligência artificial" "Minas Gerais" OR "Belo Horizonte"'
+        hl: "pt-BR"
+        gl: "BR"
+
+  - id: 4
+    code: "BLOCO 4"
+    title: "TECNOLOGIA, SOFTWARE E DESENVOLVIMENTO"
+    priority_focus: "Programação e desenvolvedores, tecnologia e inovação, aplicativos iPhone, Argon 4, novidades do ecossistema Apple e seminários/congressos de tecnologia em Minas Gerais."
+    pdf_alerts:
+      - 'Programadores e Teconologia'
+      - 'App iphone'
+      - 'argon 4'
+      - 'seminário congresso de tecnologia + minas gerais'
+    keywords:
+      - "programação"
+      - "programadores"
+      - "desenvolvimento de software"
+      - "tecnologia"
+      - "inovação"
+      - "iphone"
+      - "ios"
+      - "apple"
+      - "app store"
+      - "argon 4"
+      - "software"
+      - "aplicativo"
+      - "congresso de tecnologia"
+      - "seminário de tecnologia"
+    google_news_queries:
+      - query: 'programação OR programadores OR desenvolvedores software novidade'
+        hl: "pt-BR"
+        gl: "BR"
+      - query: '"iPhone" aplicativo OR app OR iOS Apple novidade'
+        hl: "pt-BR"
+        gl: "BR"
+      - query: '"Argon 4" OR "Argon4" tecnologia OR software OR aplicativo'
+        hl: "pt-BR"
+        gl: "BR"
+      - query: '(seminário OR congresso OR evento) tecnologia "Minas Gerais" OR "Belo Horizonte"'
+        hl: "pt-BR"
+        gl: "BR"
+
+  - id: 5
+    code: "BLOCO 5"
+    title: "INVESTIMENTOS, MERCADO FINANCEIRO E FINANÇAS"
+    priority_focus: "Carteiras recomendadas, ações recomendadas, fundos imobiliários (FIIs) recomendados, CXSE3 (Caixa Seguridade), análises de ativos e oportunidades no mercado de capitais."
+    pdf_alerts:
+      - '"Ações recomendadas"'
+      - '"Carteira recomendada"'
+      - '"Fundos imobiliários" + recomendados'
+      - 'CXSE3'
+      - 'Investimentos + Finanças'
+      - 'Recomendações + investimento'
+    keywords:
+      - "ações recomendadas"
+      - "carteira recomendada"
+      - "fundos imobiliários"
+      - "fii"
+      - "fiis"
+      - "cxse3"
+      - "caixa seguridade"
+      - "investimentos"
+      - "mercado financeiro"
+      - "ibovespa"
+      - "dividendos"
+      - "renda fixa"
+      - "recomendação de compra"
+      - "mercado de capitais"
+    google_news_queries:
+      - query: '"carteira recomendada" OR "ações recomendadas"'
+        hl: "pt-BR"
+        gl: "BR"
+      - query: '"fundos imobiliários" recomendados OR FIIs recomendados'
+        hl: "pt-BR"
+        gl: "BR"
+      - query: 'CXSE3 OR "Caixa Seguridade"'
+        hl: "pt-BR"
+        gl: "BR"
+      - query: 'recomendações investimentos "mercado financeiro" dividendos'
+        hl: "pt-BR"
+        gl: "BR"
+
+  - id: 6
+    code: "BLOCO 6"
+    title: "ECONOMIA E MERCADO AGROPECUÁRIO"
+    priority_focus: "Preço e mercado do boi gordo, agronegócio, aposentadoria e regras do INSS, indicadores econômicos brasileiros (Selic, IPCA, PIB, câmbio) com impacto em investimentos."
+    pdf_alerts:
+      - '"Boi gordo"'
+      - 'aposetandos inss'
+    keywords:
+      - "boi gordo"
+      - "arroba"
+      - "pecuária"
+      - "agropecuário"
+      - "agronegócio"
+      - "inss"
+      - "aposentadoria"
+      - "aposentados"
+      - "aposentandos"
+      - "previdência"
+      - "selic"
+      - "ipca"
+      - "inflação"
+      - "pib"
+      - "banco central"
+      - "economia brasileira"
+    google_news_queries:
+      - query: '"boi gordo" arroba OR mercado OR preço'
+        hl: "pt-BR"
+        gl: "BR"
+      - query: 'INSS aposentadoria OR aposentados OR aposentandos novidade OR regra'
+        hl: "pt-BR"
+        gl: "BR"
+      - query: 'economia Brasil Selic OR IPCA OR PIB OR dólar mercado'
+        hl: "pt-BR"
+        gl: "BR"
+      - query: '"mercado agropecuário" OR agronegócio Brasil'
+        hl: "pt-BR"
+        gl: "BR"
+
+  - id: 7
+    code: "BLOCO 7"
+    title: "CONCURSOS, EDUCAÇÃO E DESENVOLVIMENTO ACADÊMICO"
+    priority_focus: "Editais e concursos públicos (especialmente Ministério Público/MPMG/promotor), cursos de mestrado EAD, processos seletivos de pós-graduação e oportunidades acadêmicas."
+    pdf_alerts:
+      - '"Concurso Público" + "Ministério Público"'
+      - '"Concurso Público" + MPMG'
+      - 'concurso + promotor de justiça'
+      - 'curso de mestrado + ead'
+    keywords:
+      - "concurso público"
+      - "edital"
+      - "inscrições abertas"
+      - "ministério público"
+      - "mpmg"
+      - "promotor de justiça"
+      - "mestrado"
+      - "ead"
+      - "processo seletivo"
+      - "pós-graduação"
+      - "capes"
+      - "capacitação"
+      - "bolsa de estudo"
+    google_news_queries:
+      - query: '"concurso público" ("Ministério Público" OR MPMG OR "promotor de justiça")'
+        hl: "pt-BR"
+        gl: "BR"
+      - query: '"mestrado" EAD OR "ensino a distância" inscrições OR edital OR processo seletivo'
+        hl: "pt-BR"
+        gl: "BR"
+      - query: '"concurso público" edital aberto "Minas Gerais" OR federal'
+        hl: "pt-BR"
+        gl: "BR"
+
+  - id: 8
+    code: "BLOCO 8"
+    title: "TURISMO, VIAGENS E AVIAÇÃO"
+    priority_focus: "Promoções de viagens, pacotes e passagens aéreas saindo do Aeroporto Internacional de Belo Horizonte em Confins (CNF) ou Pampulha/BH, promoções de hospedagem (resorts, pousadas, hotéis-fazenda), aluguel de veículos e viagens/roteiros deslocando de carro a partir de Belo Horizonte/MG (cidades históricas, Caeté, Brumadinho/Inhotim, Serra do Cipó, Lavras Novas, Capitólio, Monte Verde, Diamantina, Circuito das Águas, Araxá e interior mineiro), além de novas rotas aéreas, promoções e notícias da Qatar Airways e outras companhias, destinos na Tailândia e Vietnã, e dicas para quem viaja sozinho."
+    pdf_alerts:
+      - 'Promoções de viagens e passagens saindo de CNF / Confins / Belo Horizonte'
+      - 'Promoções de viagens, pousadas, resorts e roteiros deslocando de carro de Belo Horizonte/MG'
+      - 'Tailândia'
+      - 'Vietnã turismo'
+      - 'Qatar Airways'
+      - 'turismo e viagens'
+    priority_keywords:
+      - "confins"
+      - "cnf"
+      - "bh airport"
+      - "aeroporto internacional de belo horizonte"
+      - "aeroporto da pampulha"
+      - "saindo de belo horizonte"
+      - "saindo de bh"
+      - "saindo de confins"
+      - "belo horizonte"
+      - "minas gerais"
+      - "viagem de carro"
+      - "de carro"
+      - "aluguel de carro"
+      - "bate e volta"
+      - "bate-volta"
+      - "roteiro de carro"
+      - "hotel fazenda"
+      - "hotel-fazenda"
+      - "pousada"
+      - "resort"
+      - "tauá"
+      - "taua"
+      - "caeté"
+      - "ouro preto"
+      - "mariana"
+      - "tiradentes"
+      - "são joão del-rei"
+      - "inhotim"
+      - "brumadinho"
+      - "serra do cipó"
+      - "lavras novas"
+      - "macacos"
+      - "capitólio"
+      - "monte verde"
+      - "ibitipoca"
+      - "diamantina"
+      - "carrancas"
+      - "são lourenço"
+      - "poços de caldas"
+      - "araxá"
+      - "qatar airways"
+      - "tailândia"
+      - "thailand"
+      - "vietnã"
+      - "vietnam"
+      - "viajar sozinho"
+      - "solo travel"
+    keywords:
+      - "turismo"
+      - "viagens"
+      - "viajar sozinho"
+      - "solo travel"
+      - "tailândia"
+      - "thailand"
+      - "vietnã"
+      - "vietnam"
+      - "qatar airways"
+      - "companhia aérea"
+      - "rota aérea"
+      - "voo direto"
+      - "passagem aérea"
+      - "passagens aéreas"
+      - "passagens promocionais"
+      - "promoção de passagens"
+      - "pacotes de viagem"
+      - "aviação"
+      - "visto"
+      - "confins"
+      - "cnf"
+      - "bh airport"
+      - "aeroporto da pampulha"
+      - "saindo de belo horizonte"
+      - "saindo de bh"
+      - "saindo de confins"
+      - "aluguel de carro"
+      - "viagem de carro"
+      - "roteiro de carro"
+      - "bate e volta"
+      - "bate-volta"
+      - "hotel fazenda"
+      - "hotel-fazenda"
+      - "pousada"
+      - "resort"
+      - "tauá"
+      - "inhotim"
+      - "serra do cipó"
+      - "lavras novas"
+      - "capitólio"
+      - "ouro preto"
+      - "tiradentes"
+      - "monte verde"
+      - "ibitipoca"
+      - "diamantina"
+      - "carrancas"
+      - "araxá"
+    google_news_queries:
+      - query: '("Confins" OR "CNF" OR "Belo Horizonte") ("passagens aéreas" OR "passagens promocionais" OR promoção OR pacote OR voo)'
+        hl: "pt-BR"
+        gl: "BR"
+        serpapi: true
+      - query: '("Belo Horizonte" OR "Minas Gerais") (viagem OR turismo OR pousada OR resort OR "hotel fazenda" OR "de carro" OR "bate e volta") (promoção OR desconto OR pacote OR roteiro)'
+        hl: "pt-BR"
+        gl: "BR"
+        serpapi: true
+      - query: '"Qatar Airways" voo OR rota OR promoção OR Brasil'
+        hl: "pt-BR"
+        gl: "BR"
+        serpapi: true
+      - query: '("Ouro Preto" OR "Tiradentes" OR "Serra do Cipó" OR "Capitólio" OR "Monte Verde" OR "Inhotim" OR "Caeté") (turismo OR pousada OR resort OR hotel OR viagem)'
+        hl: "pt-BR"
+        gl: "BR"
+      - query: 'Tailândia turismo OR viagem OR visto OR destino'
+        hl: "pt-BR"
+        gl: "BR"
+      - query: 'Vietnã turismo OR viagem OR visto OR destino'
+        hl: "pt-BR"
+        gl: "BR"
+      - query: 'turismo viagens "passagens aéreas" OR "nova rota" OR "viajar sozinho"'
+        hl: "pt-BR"
+        gl: "BR"
+      - query: '"Qatar Airways" OR "Thailand tourism" OR "Vietnam tourism" news'
+        hl: "en-US"
+        gl: "US"
+
+  - id: 9
+    code: "BLOCO 9"
+    title: "MINAS GERAIS, NEGÓCIOS E ASSUNTOS REGIONAIS"
+    priority_focus: "Acontecimentos relevantes em Belo Horizonte e Dores do Indaiá, pão de queijo e gastronomia mineira, taxistas e transporte, negócios e eventos regionais em Minas Gerais."
+    pdf_alerts:
+      - '"Belo Horizonte"'
+      - '"Dores do Indaiá"'
+      - '"Pão de Queijo" + "minas gerais"'
+      - 'Taxistas'
+    keywords:
+      - "belo horizonte"
+      - "dores do indaiá"
+      - "pão de queijo"
+      - "gastronomia mineira"
+      - "queijo minas"
+      - "taxistas"
+      - "táxi"
+      - "transporte"
+      - "minas gerais"
+      - "negócios mg"
+      - "economia mineira"
+      - "prefeitura de belo horizonte"
+      - "pbh"
+    google_news_queries:
+      - query: '"Belo Horizonte" negócios OR transporte OR evento OR cidade'
+        hl: "pt-BR"
+        gl: "BR"
+      - query: '"Dores do Indaiá"'
+        hl: "pt-BR"
+        gl: "BR"
+      - query: '"pão de queijo" OR "gastronomia mineira" "Minas Gerais"'
+        hl: "pt-BR"
+        gl: "BR"
+      - query: 'taxistas OR táxi "Belo Horizonte" OR "Minas Gerais" OR Brasil'
+        hl: "pt-BR"
+        gl: "BR"

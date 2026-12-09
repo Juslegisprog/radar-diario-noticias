@@ -1,0 +1,10 @@
+{
+  "edicoes": [
+    {
+      "data_iso": "2026-12-08",
+      "data": "08/12/2026",
+      "arquivo": "historico/radar_2026-12-08.json",
+      "total_noticias": 30
+    }
+  ]
+}

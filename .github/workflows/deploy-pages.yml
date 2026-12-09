@@ -1,0 +1,46 @@
+name: Deploy Radar Diário to GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Prepare static site
+        run: |
+          mkdir -p _site/data/historico
+          cp -r web/* _site/
+          cp data/radar_latest.json _site/data/ 2>/dev/null || true
+          cp data/indice.json _site/data/ 2>/dev/null || true
+          cp -r data/historico/*.json _site/data/historico/ 2>/dev/null || true
+          sed -i 's|\.\./data/|./data/|g' _site/app.js
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: '_site'
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

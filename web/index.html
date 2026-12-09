@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Radar Diário de Notícias — Painel Interativo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-badge">RADAR</span>
+        <div>
+          <h1 id="report-title">RADAR DIÁRIO DE NOTÍCIAS</h1>
+          <p id="report-meta" class="meta-text">Carregando edição...</p>
+        </div>
+      </div>
+      <div class="controls">
+        <label class="control-group">
+          <span>Edição</span>
+          <select id="edition-select" aria-label="Selecionar edição"></select>
+        </label>
+        <label class="control-group">
+          <span>Relevância</span>
+          <select id="relevance-filter" aria-label="Filtrar por relevância">
+            <option value="all">Todas</option>
+            <option value="Alta">Alta</option>
+            <option value="Média">Média</option>
+            <option value="Baixa">Baixa</option>
+          </select>
+        </label>
+        <label class="control-group search-group">
+          <span>Buscar</span>
+          <input id="search-input" type="search" placeholder="Filtrar por título, fonte ou tema..." />
+        </label>
+      </div>
+    </div>
+    <nav class="tabs-bar" aria-label="Abas temáticas">
+      <div class="container tabs-scroll" id="tabs-container"></div>
+    </nav>
+  </header>
+
+  <main class="container main-content">
+    <div id="status-banner" class="status-banner hidden"></div>
+    <section id="tab-content" class="tab-content"></section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p id="legal-note" class="legal-note"></p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
