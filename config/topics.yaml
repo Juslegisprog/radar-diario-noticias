@@ -12,8 +12,8 @@ llm:
   primary_model: "gemini-3.5-flash-lite"
   fallback_model: "gemini-4-argon"
   tertiary_model: "gemini-4-hydrogen"
-  max_articles_per_block_for_llm: 25
-  max_output_articles_per_block: 10
+  max_articles_per_block_for_llm: 40
+  max_output_articles_per_block: 18
   inter_call_delay_seconds: 1.5
 
 http:

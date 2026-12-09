@@ -391,7 +391,8 @@ class EditorialCurator:
             f"LIMITE MÁXIMO DE ITENS CONSOLIDADOS: {self.max_output_per_block}\n\n"
             f"{block_extra_guidance}"
             "Analise os artigos verificados (todos já confirmados na janela de 48 horas) abaixo. "
-            "Se algum artigo não tiver relação real e útil com este bloco, NÃO o selecione.\n\n"
+            f"Busque selecionar o máximo de notícias relevantes e distintas possível (idealmente entre 10 e {self.max_output_per_block} itens por bloco quando houver volume suficiente nos artigos verificados, incluindo notícias de relevância Alta, Média e Baixa que sejam úteis para o tema). "
+            "Descarte apenas duplicatas sobre o mesmo fato ou ruído sem relação com este bloco.\n\n"
             f"ARTIGOS VERIFICADOS:\n{json.dumps(articles_payload, ensure_ascii=False, indent=2)}"
         )
 
